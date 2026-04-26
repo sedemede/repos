@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "id": "stop-set", "label": "Set a hard stop before entry", "active": true },
+    { "id": "size-fixed", "label": "Risked ≤ planned $ per trade", "active": true },
+    { "id": "no-revenge", "label": "No revenge trade after a loss", "active": true },
+    { "id": "session-only", "label": "Traded only in my edge session", "active": true },
+    { "id": "setup-listed", "label": "Setup matches my A+ list", "active": true },
+    { "id": "no-fomo", "label": "Did not chase extended moves", "active": true },
+    { "id": "max-trades", "label": "Stayed under daily trade cap", "active": true },
+    { "id": "loss-cap", "label": "Stopped at daily loss cap", "active": true }
+  ]
+}

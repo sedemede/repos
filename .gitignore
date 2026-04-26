@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+dist
+.env
+.env.local
+.DS_Store
+*.log
+.next/
+.vercel
+.turbo
+tsconfig.tsbuildinfo
+
+# Local user data — keep the repo clean. Comment this out if you want to commit
+# your trading log alongside the code.
+data/trades.json
+data/goals.json
+data/journal/*.md
+!data/journal/.gitkeep
